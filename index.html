@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharanya Nagar - Author Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <h1 class="logo">Sharanya Nagar</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#works">Works</a></li>
+                    <li><a href="#feedback">Feedback</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="page-section hero-section">
+            <div class="container">
+                <h2>Sharanya Nagar</h2>
+                <span class="section-title-underline"></span>
+                <p class="hero-tagline">Aspiring author weaving stories that explore the human experience through fiction, poetry, and creative prose.</p>
+                <p class="hero-text">Welcome to my literary world. I craft narratives that blend emotion with imagination, exploring themes of identity, relationships, and the beauty of everyday moments.</p>
+                <a href="#works" class="btn-primary">Explore My Writing</a>
+            </div>
+        </section>
+
+        <section id="works" class="page-section works-section">
+            <div class="container">
+                <h2 class="section-title">My Works</h2>
+                <span class="section-title-underline"></span>
+
+                <div class="filter-tabs">
+                    <button class="tab active" data-filter="all">All</button>
+                    <button class="tab" data-filter="fiction">Fiction</button>
+                    <button class="tab" data-filter="poetry">Poetry</button>
+                    <button class="tab" data-filter="articles">Articles</button>
+                </div>
+
+                <div class="works-grid">
+                    <div class="work-card work-item fiction">
+                        <p class="work-category">Fiction</p>
+                        <h3>The Forgotten Garden</h3>
+                        <p class="work-excerpt">In a small town where time seems to stand still, an old garden holds secrets that one woman must uncover...</p>
+                        <a href="#" class="read-more-link">Read More &rarr;</a>
+                    </div>
+
+                    <div class="work-card work-item poetry">
+                        <p class="work-category">Poetry</p>
+                        <h3>Whispers of Dawn</h3>
+                        <p class="work-excerpt">Morning breaks with gentle light / Painting clouds in amber bright / Whispers soft of dreams now past...</p>
+                        <a href="#" class="read-more-link">Read More &rarr;</a>
+                    </div>
+
+                    <div class="work-card work-item articles">
+                        <p class="work-category">Articles</p>
+                        <h3>The Art of Slow Living</h3>
+                        <p class="work-excerpt">In our fast-paced world, we've forgotten the beauty of taking our time. This article explores the philosophy of slow living...</p>
+                        <a href="#" class="read-more-link">Read More &rarr;</a>
+                    </div>
+
+                    </div>
+            </div>
+        </section>
+
+        <section id="feedback" class="page-section feedback-section">
+            <div class="container">
+                <h2 class="section-title">What Readers Say</h2>
+                <span class="section-title-underline"></span>
+
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <blockquote class="quote">
+                            "Sharanya has a unique voice that captures both vulnerability and strength. Her attention to character development and emotional depth is remarkable for an emerging writer."
+                        </blockquote>
+                        <p class="author">**Dr. Priya Sharma**</p>
+                        <p class="role">Writing Mentor</p>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <blockquote class="quote">
+                            "I was completely absorbed by her storytelling. The way she weaves everyday moments into profound observations is truly special. Can't wait to see her published!"
+                        </blockquote>
+                        <p class="author">**Rahul Mehta**</p>
+                        <p class="role">Beta Reader</p>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <blockquote class="quote">
+                            "Her poetry has a musicality that stays with you long after reading. Sharanya's work demonstrates both technical skill and genuine emotional intelligence."
+                        </blockquote>
+                        <p class="author">**Anita Desai**</p>
+                        <p class="role">Fellow Writer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page-section contact-section">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <span class="section-title-underline"></span>
+
+                <div class="contact-card">
+                    <h3 class="card-title">Send Me a Message</h3>
+                    <p class="card-subtitle">Whether you have a question about my work, collaboration opportunities, or just want to say hello, I'd love to hear from you.</p>
+
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What's this about?">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message <span class="required">*</span></label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
